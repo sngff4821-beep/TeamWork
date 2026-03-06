@@ -40,18 +40,6 @@ function Card() {
             title: "6",
             Price: "6",
         },
-        {
-            id: 7,
-            img: "https://i.pinimg.com/736x/8e/2a/09/8e2a097635807160306fc7d05a8b8ac0.jpg",
-            title: "7",
-            Price: "7",
-        },
-        {
-            id: 8,
-            img: "https://i.pinimg.com/1200x/ff/8e/00/ff8e00fb6aaae197fa1e976a1949254e.jpg",
-            title: "8",
-            Price: "8"
-        },
 
     ]
     return (
