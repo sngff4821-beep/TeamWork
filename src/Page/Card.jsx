@@ -27,19 +27,6 @@ function Card() {
             title: "4",
             Price: "4"
         },
-        {
-            id: 5,
-            img: "https://i.pinimg.com/474x/1d/b8/10/1db810bc7ff9f5aa2f21fe7b35059901.jpg",
-            title: "5",
-            Price: "5",
-
-        },
-        {
-            id: 6,
-            img: "https://i.pinimg.com/736x/a7/08/b3/a708b386bb4b2245b924dbe63faccfbc.jpg",
-            title: "6",
-            Price: "6",
-        },
 
     ]
     return (
