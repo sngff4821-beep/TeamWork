@@ -3,7 +3,7 @@ import React from 'react'
 function Contact() {
   return (
     <div>
-      <h1>This Contact Page</h1>
+      <h1> i change it againt </h1>
     </div>
   )
 }

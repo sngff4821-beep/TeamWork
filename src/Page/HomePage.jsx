@@ -22,7 +22,6 @@ function HomePage() {
                 </div>
 
             </div>
-
             <Card />
         </div>
 
